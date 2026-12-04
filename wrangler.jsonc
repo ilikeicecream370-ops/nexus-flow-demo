@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "nexus-flow-demo",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-05",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "run_worker_first": ["/mobile", "/mobile/"]
+  }
+}

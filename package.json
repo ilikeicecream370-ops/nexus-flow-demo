@@ -1,0 +1,12 @@
+{
+  "name": "nexus-flow-demo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Seele's static engineering Agent collaboration demo",
+  "scripts": {
+    "start": "python scripts/preview.py",
+    "check": "node scripts/verify.mjs",
+    "deploy:worker": "npx wrangler deploy"
+  }
+}
